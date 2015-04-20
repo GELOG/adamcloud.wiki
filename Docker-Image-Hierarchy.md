@@ -1,2 +1,5 @@
-
+# Current setup
 ![image hierarchy](http://yuml.me/diagram/plain;dir:LR/class/[SNAP:1.0beta15]-^[Ubuntu:14.04.1], [ADAM:0.14]-^[Spark:1.1-bin-hadoop2.3], [ADAM:0.15]-^[Spark:1.2-bin-hadoop2.3], [Avocado:0.0-master-branch-s1.1-h2.3]-^[Spark:1.1-bin-hadoop2.3], [Avocado:0.0-master-branch-s1.2-h2.3]-^[Spark:1.2-bin-hadoop2.3], [Spark:1.1-bin-hadoop2.3]-^[Java:openjdk7], [Spark:1.1-bin-hadoop2.4]-^[Java:openjdk7], [Spark:1.2-bin-hadoop2.3]-^[Java:openjdk7], [Java:openjdk7]-^[Ubuntu:14.04.1], [Hadoop:2.3]-^[Java:openjdk7], [Hadoop:2.6]-^[Java:openjdk7], [Spark:1.1-bin-hadoop2.3]->[Hadoop:2.3], [Spark:1.2-bin-hadoop2.3]->[Hadoop:2.3])
+
+# Future evolution
+![image hierarchy](http://yuml.me/diagram/plain;dir:LR/class/[SNAP:1.0beta15]-^[Ubuntu:14.04.1], [ADAM:0.14.0]-^[Spark:1.1.0-hadoop2.3], [ADAM:0.16.0]-^[Spark:1.2.1-hadoop2.3], [ADAM:0.15.0]-^[Spark:1.2.1-hadoop2.3], [Avocado:0.0.3]-^[Spark:1.2.1-hadoop2.3], [Spark:1.1.0-hadoop2.3]-^[Java:7u75-jdk], [Spark:1.1.0-hadoop2.4]-^[Java:7u75-jdk],[Spark:1.3.0-hadoop2.3]-^[Java:7u75-jdk], [Spark:1.2.1-hadoop2.3]-^[Java:7u75-jdk], [Java:7u75-jdk]-^[Ubuntu:14.04.1], [Hadoop:2.3.0]-^[Java:7u75-jdk], [Hadoop:2.6.0]-^[Java:7u75-jdk], [Spark:1.1.0-hadoop2.3]->[Hadoop:2.3.0], [Spark:1.2.1-hadoop2.3]->[Hadoop:2.3.0])
